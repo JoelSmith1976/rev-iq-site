@@ -22,9 +22,9 @@ const FORMSPREE_ENDPOINT = "https://formspree.io/f/mjgnyqgj";
  * numeric conversion ID below. Leave as null to skip.
  */
 const LINKEDIN_CONVERSIONS = {
-  contact: null,  // homepage Contact form sent
-  download: null, // gated PDF download requested
-  skill: null,    // AI skill downloaded
+  contact: 30921876,  // Rev-IQ - Contact form sent (Lead)
+  download: 30921884, // Rev-IQ - PDF download (Download)
+  skill: 30921892,    // Rev-IQ - Skill download (Download)
 };
 
 function trackLinkedInConversion(kind) {

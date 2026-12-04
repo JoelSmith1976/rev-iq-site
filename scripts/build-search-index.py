@@ -51,6 +51,17 @@ for path in sorted(ROOT.rglob("*.html")):
     title = re.sub(r"\s*\|\s*Rev-IQ( Advisory)?\s*$", "", title)
     desc_tag = soup.find("meta", attrs={"name": "description"})
     desc = clean(desc_tag.get("content") if desc_tag else "")
+    price = ""
+    amt = soup.select_one(".price .amt")
+    if amt:
+        # Paid product page: show the price and a "purchase required" note in results.
+        # Distinct prices in the page's structured data (e.g. ebook and paperback).
+        vals = sorted({float(v) for v in re.findall(r'"price"\s*:\s*"([0-9.]+)"', str(soup))})
+        low = clean(amt.get_text())
+        if len(vals) > 1:
+            v = vals[0]
+            low = "From A$" + (f"{v:,.2f}" if v % 1 else f"{v:,.0f}")
+        price = low + " inc GST"
     main = soup.find("main") or soup.body
     if main is None:
         continue
@@ -68,6 +79,8 @@ for path in sorted(ROOT.rglob("*.html")):
         "h": " · ".join(h for h in [heading] + heads if h)[:600],
         "b": body[:BODY_CHARS],
     })
+    if price:
+        docs[-1]["p"] = price
 
 out = ROOT / "search-index.json"
 out.write_text(json.dumps({"v": 1, "docs": docs}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

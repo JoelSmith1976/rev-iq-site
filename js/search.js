@@ -34,7 +34,7 @@
     ".ss-body{overflow-y:auto;padding:0.4rem}" +
     ".ss-list{list-style:none;margin:0;padding:0}" +
     ".ss-item a{display:block;padding:0.75rem 0.8rem;border-radius:10px;color:inherit;text-decoration:none}" +
-    ".ss-item a:hover,.ss-item[aria-selected='true'] a{background:var(--color-primary-soft,#dceeea)}" +
+    ".ss-item a:hover,.ss-item a[aria-selected='true']{background:var(--color-primary-soft,#dceeea)}" +
     ".ss-meta{display:block;font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:var(--color-primary-hover,#084f49);margin-bottom:0.2rem}" +
     ".ss-title{display:block;font-family:var(--font-display,'Space Grotesk',Inter,sans-serif);font-weight:600;font-size:1rem;line-height:1.35;color:var(--color-text,#1c1912)}" +
     ".ss-snip{display:block;margin-top:0.25rem;font-size:0.86rem;line-height:1.5;color:var(--color-text-muted,#5c5344);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}" +
@@ -137,7 +137,7 @@
   }
 
   function setActive(i) {
-    var items = list.querySelectorAll(".ss-item");
+    var items = list.querySelectorAll(".ss-opt");
     if (!items.length) { active = -1; input.removeAttribute("aria-activedescendant"); return; }
     active = (i + items.length) % items.length;
     items.forEach(function (el, n) { el.setAttribute("aria-selected", n === active ? "true" : "false"); });
@@ -148,7 +148,7 @@
   function track(q, n) {
     clearTimeout(trackTimer);
     trackTimer = setTimeout(function () {
-      if (typeof window.gtag === "function" && q.length > 1) window.gtag("event", "search", { search_term: q, results: n });
+      if (typeof window.gtag === "function" && q.length > 1) window.gtag("event", "search", { results: n, query_length: q.length, zero_results: n === 0 }); // no typed text to GA4 (M-005)
     }, 1200);
   }
 
@@ -178,7 +178,7 @@
     if (m) m.hidden = true;
     list.innerHTML = results.map(function (r, i) {
       var d = r.d;
-      return '<li class="ss-item" role="option" id="ss-opt-' + i + '" aria-selected="false"><a href="' + esc(d.u) + '" tabindex="-1">' +
+      return '<li class="ss-item" role="presentation"><a class="ss-opt" role="option" id="ss-opt-' + i + '" aria-selected="false" href="' + esc(d.u) + '" tabindex="-1">' +
         '<span class="ss-meta">' + esc(d.s) + (d.p ? '<span class="ss-paid">Paid</span>' : "") + "</span>" +
         '<span class="ss-title">' + highlight(d.t, r.ts) + "</span>" +
         '<span class="ss-snip">' + highlight(snippet(d, r.ts), r.ts) + "</span>" +
@@ -227,7 +227,7 @@
       if (e.key === "ArrowDown") { e.preventDefault(); setActive(active + 1); }
       else if (e.key === "ArrowUp") { e.preventDefault(); setActive(active - 1); }
       else if (e.key === "Enter") {
-        var a = list.querySelector(".ss-item[aria-selected='true'] a");
+        var a = list.querySelector(".ss-opt[aria-selected='true']");
         if (a) { e.preventDefault(); window.location.href = a.getAttribute("href"); }
       }
     });

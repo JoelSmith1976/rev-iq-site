@@ -148,7 +148,7 @@
   function track(q, n) {
     clearTimeout(trackTimer);
     trackTimer = setTimeout(function () {
-      if (typeof window.gtag === "function" && q.length > 1) window.gtag("event", "search", { search_term: q, results: n });
+      if (typeof window.gtag === "function" && q.length > 1) window.gtag("event", "search", { results: n, query_length: q.length, zero_results: n === 0 }); // no typed text to GA4 (M-005)
     }, 1200);
   }
 

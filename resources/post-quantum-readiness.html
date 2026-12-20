@@ -336,6 +336,9 @@
     .insight-topic { color: var(--color-primary-hover); font-weight: 600; }
     @media (max-width: 720px) { .insight-card { grid-template-columns: 1fr; } }
     .article-body p.last-checked { font-size: var(--text-sm); color: var(--color-text-muted); }
+    .article-body .pqc-card { margin: var(--space-6) 0; }
+    .article-body .pqc-card h3 { margin-top: 0; }
+    .article-body .pqc-card .dl-sections li { margin: 0; }
     .dl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--space-4); margin: var(--space-4) 0 var(--space-8); }
     .dl-mini { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); }
     .dl-mini .label { font-size: var(--text-xs); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-primary-hover); font-weight: 700; }
@@ -454,24 +457,111 @@
 <h3>12. Who owns this, what's the budget, and when does the board next see a dated plan?</h3>
 <p>Without an owner and a date, post-quantum stays a slide in someone's strategy deck. Ask for a one-page plan to 2030, reviewed by the board at least once a year.</p>
 <h2 id="free-downloads">Free downloads</h2>
-<div class="dl-grid"><article class="card dl-mini">
-            <div class="label">PDF · Free download</div>
-            <h3>12 questions to ask your CTO</h3>
+<div class="download-card has-inside pqc-card" id="download-12-questions-to-ask-your-cto">
+          <div class="dl-top">
+          <div>
+            <div class="label">Checklist · Free with email</div>
+            <h3>Post-Quantum Readiness: 12 Questions to Ask Your CTO</h3>
             <p>The questions above, with what a good answer sounds like and what to do if you don't get one.</p>
-            <a class="btn btn-secondary btn-sm" href="/assets/rev-iq-pqc-12-questions-to-ask-your-cto.pdf" download>Download the PDF</a>
-          </article>
-<article class="card dl-mini">
-            <div class="label">PDF · Free download</div>
-            <h3>90-day plan template</h3>
+          </div>
+          <form class="gate-form" data-rev-iq-form data-pdf="../assets/rev-iq-pqc-12-questions-to-ask-your-cto.pdf">
+            <input type="hidden" name="_subject" value="Download Request: Post-Quantum Readiness: 12 Questions to Ask Your CTO | rev-iq.ai" />
+            <input type="hidden" name="asset" value="Post-Quantum Readiness: 12 Questions to Ask Your CTO" />
+            <input type="hidden" name="form_type" value="Download request" />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+            <div data-state="idle" class="gate-fields">
+              <input type="email" name="email" placeholder="you@company.com" required aria-label="Email address" />
+              <button class="btn btn-primary" type="submit">Get the PDF</button>
+            </div>
+            <label class="gate-optin" data-state="idle"><input type="checkbox" name="marketing_opt_in" value="yes" /><span>Also send me occasional Rev-IQ resources and updates. Unsubscribe any time.</span></label>
+            <p data-state="success" hidden class="gate-msg">Thanks. Your download should start automatically. If it doesn't, <a href="../assets/rev-iq-pqc-12-questions-to-ask-your-cto.pdf" download>open the PDF here</a>.</p>
+            <p data-state="error" hidden class="gate-msg gate-msg-error">Something went wrong. Email joel.smith@rev-iq.ai and we'll send it directly.</p>
+            <p class="gate-note" data-state="idle">We only use your email for this request unless you opt in. <a href="../privacy">Privacy notice</a></p>
+          </form>
+          </div>
+          <div class="dl-inside">
+            <img class="dl-thumb" src="../assets/previews/pqc-12-questions-to-ask-your-cto.webp" alt="First page of the Post-Quantum Readiness: 12 Questions to Ask Your CTO PDF" width="560" height="449" loading="lazy" />
+            <div class="dl-details">
+              <div class="dl-label">What's inside</div>
+              <ol class="dl-sections"><li>How to use this</li><li>The 12 questions, each with why it matters</li><li>What a good answer sounds like</li><li>What to do if you don&#x27;t get one</li><li>Space for notes</li><li>After the conversation</li></ol>
+              <dl class="dl-facts">
+                <div><dt>Format</dt><dd>PDF, 7 pages, designed to print and fill in</dd></div>
+                <div><dt>Best for</dt><dd>CEOs preparing a conversation with their CTO or security lead</dd></div>
+                <div><dt>After you submit</dt><dd>Your download starts straight away. Nothing is emailed to you, and you won't be added to a mailing list unless you tick the opt-in.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+<div class="download-card has-inside pqc-card" id="download-90-day-plan-template">
+          <div class="dl-top">
+          <div>
+            <div class="label">Template · Free with email</div>
+            <h3>Post-Quantum Readiness: 90-Day Plan Template</h3>
             <p>A three-month plan, from inventory to a customer-ready answer and a dated roadmap to 2030, with owners and checkpoints.</p>
-            <a class="btn btn-secondary btn-sm" href="/assets/rev-iq-pqc-90-day-plan-template.pdf" download>Download the PDF</a>
-          </article>
-<article class="card dl-mini">
-            <div class="label">PDF · Free download</div>
-            <h3>Customer answer pack</h3>
+          </div>
+          <form class="gate-form" data-rev-iq-form data-pdf="../assets/rev-iq-pqc-90-day-plan-template.pdf">
+            <input type="hidden" name="_subject" value="Download Request: Post-Quantum Readiness: 90-Day Plan Template | rev-iq.ai" />
+            <input type="hidden" name="asset" value="Post-Quantum Readiness: 90-Day Plan Template" />
+            <input type="hidden" name="form_type" value="Download request" />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+            <div data-state="idle" class="gate-fields">
+              <input type="email" name="email" placeholder="you@company.com" required aria-label="Email address" />
+              <button class="btn btn-primary" type="submit">Get the PDF</button>
+            </div>
+            <label class="gate-optin" data-state="idle"><input type="checkbox" name="marketing_opt_in" value="yes" /><span>Also send me occasional Rev-IQ resources and updates. Unsubscribe any time.</span></label>
+            <p data-state="success" hidden class="gate-msg">Thanks. Your download should start automatically. If it doesn't, <a href="../assets/rev-iq-pqc-90-day-plan-template.pdf" download>open the PDF here</a>.</p>
+            <p data-state="error" hidden class="gate-msg gate-msg-error">Something went wrong. Email joel.smith@rev-iq.ai and we'll send it directly.</p>
+            <p class="gate-note" data-state="idle">We only use your email for this request unless you opt in. <a href="../privacy">Privacy notice</a></p>
+          </form>
+          </div>
+          <div class="dl-inside">
+            <img class="dl-thumb" src="../assets/previews/pqc-90-day-plan-template.webp" alt="First page of the Post-Quantum Readiness: 90-Day Plan Template PDF" width="560" height="449" loading="lazy" />
+            <div class="dl-details">
+              <div class="dl-label">What's inside</div>
+              <ol class="dl-sections"><li>What this plan is for</li><li>The plan on a page</li><li>Days 1-30: find out</li><li>Days 31-60: fix the quick wins and ask your suppliers</li><li>Days 61-90: be ready to answer</li><li>Rules that keep the plan honest</li><li>The official deadlines</li></ol>
+              <dl class="dl-facts">
+                <div><dt>Format</dt><dd>PDF, 5 pages, landscape, designed to print and fill in</dd></div>
+                <div><dt>Best for</dt><dd>Leadership teams turning post-quantum readiness into an owned, dated plan</dd></div>
+                <div><dt>After you submit</dt><dd>Your download starts straight away. Nothing is emailed to you, and you won't be added to a mailing list unless you tick the opt-in.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+<div class="download-card has-inside pqc-card" id="download-customer-answer-pack">
+          <div class="dl-top">
+          <div>
+            <div class="label">Template · Free with email</div>
+            <h3>Post-Quantum Customer Answer Pack</h3>
             <p>A draft-answer template for all 31 ASD, CISA and NSA vendor questions, written for a SaaS company to adapt honestly for security questionnaires, renewals and trust pages.</p>
-            <a class="btn btn-secondary btn-sm" href="/assets/rev-iq-pqc-customer-answer-pack.pdf" download>Download the PDF</a>
-          </article></div>
+          </div>
+          <form class="gate-form" data-rev-iq-form data-pdf="../assets/rev-iq-pqc-customer-answer-pack.pdf">
+            <input type="hidden" name="_subject" value="Download Request: Post-Quantum Customer Answer Pack | rev-iq.ai" />
+            <input type="hidden" name="asset" value="Post-Quantum Customer Answer Pack" />
+            <input type="hidden" name="form_type" value="Download request" />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+            <div data-state="idle" class="gate-fields">
+              <input type="email" name="email" placeholder="you@company.com" required aria-label="Email address" />
+              <button class="btn btn-primary" type="submit">Get the PDF</button>
+            </div>
+            <label class="gate-optin" data-state="idle"><input type="checkbox" name="marketing_opt_in" value="yes" /><span>Also send me occasional Rev-IQ resources and updates. Unsubscribe any time.</span></label>
+            <p data-state="success" hidden class="gate-msg">Thanks. Your download should start automatically. If it doesn't, <a href="../assets/rev-iq-pqc-customer-answer-pack.pdf" download>open the PDF here</a>.</p>
+            <p data-state="error" hidden class="gate-msg gate-msg-error">Something went wrong. Email joel.smith@rev-iq.ai and we'll send it directly.</p>
+            <p class="gate-note" data-state="idle">We only use your email for this request unless you opt in. <a href="../privacy">Privacy notice</a></p>
+          </form>
+          </div>
+          <div class="dl-inside">
+            <img class="dl-thumb" src="../assets/previews/pqc-customer-answer-pack.webp" alt="First page of the Post-Quantum Customer Answer Pack PDF" width="560" height="449" loading="lazy" />
+            <div class="dl-details">
+              <div class="dl-label">What's inside</div>
+              <ol class="dl-sections"><li>Why this pack exists</li><li>How to use it</li><li>Five rules for honest answers</li><li>Draft answers to all 31 ASD, CISA and NSA questions</li><li>Before you send anything</li></ol>
+              <dl class="dl-facts">
+                <div><dt>Format</dt><dd>PDF, 6 pages, a template to adapt</dd></div>
+                <div><dt>Best for</dt><dd>SaaS companies answering security questionnaires, tenders and renewals</dd></div>
+                <div><dt>After you submit</dt><dd>Your download starts straight away. Nothing is emailed to you, and you won't be added to a mailing list unless you tick the opt-in.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
 <h2 id="run-the-free-readiness-check">Run the free readiness check</h2>
 <div class="card path-card skill-card">
           <span class="kicker">Free AI skill · Claude, ChatGPT and Perplexity</span>

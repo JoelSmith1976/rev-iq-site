@@ -13,6 +13,7 @@ Rev-IQ publishes a free resource library of frameworks and templates covering re
 ## Resource index
 
 - [Resource Library](https://rev-iq.ai/resources): Full library of 50 frameworks and templates, organised by function, challenge and stage, with six guided paths (revenue engine, retention and expansion, operating discipline, AI adoption, partners, new business).
+- [Post-quantum readiness for SaaS CEOs](https://rev-iq.ai/resources/post-quantum-readiness): Free toolkit with 12 questions to ask your CTO, a 90-day plan template and draft answers to the 31 ASD, CISA and NSA post-quantum vendor questions.
 - [Browse by Challenge](https://rev-iq.ai/browse-by-challenge): Find the right resource by the specific business problem you're facing.
 - [Who It's For](https://rev-iq.ai/who-its-for): How Rev-IQ resources map to different leadership roles and company stages.
 
@@ -67,6 +68,7 @@ Free AI skills for Claude, ChatGPT and Perplexity, each built on a Rev-IQ framew
 - [Rev-IQ Six SaaS Numbers](https://rev-iq.ai/skills/six-saas-numbers): Calculates MRR, churn, CAC, payback and runway from your P&L and flags what needs attention.
 - [Rev-IQ Pipeline Health Check](https://rev-iq.ai/skills/pipeline-health-check): Reads your CRM export, flags stalled deals and missing next steps, and shows the trusted pipeline.
 - [Rev-IQ AI Readiness Check](https://rev-iq.ai/skills/ai-readiness-check): Scores tooling, governance, skills and use cases and names the readiness gap to close first.
+- [Rev-IQ Post-Quantum Readiness Check](https://rev-iq.ai/skills/pqc-readiness-check): Scores post-quantum readiness in six areas and drafts a board one-pager with the first gap to fix.
 - [Rev-IQ Positioning Sharpener](https://rev-iq.ai/skills/positioning-sharpener): Works through a seven-part positioning canvas and drafts your statement and headlines.
 - [Rev-IQ Founder-led Sales Kit](https://rev-iq.ai/skills/bundles/founder-led-sales-kit): Paid bundle (A$149 inc GST) of five skills: GTM motion picker, discovery call prep and debrief, deal qualification scorer, follow-up email writer and account plan builder.
 - [Rev-IQ Board and Leadership Pack](https://rev-iq.ai/skills/bundles/board-and-leadership-pack): Paid bundle (A$199 inc GST) of four skills: management report drafter, board agenda and pre-read builder, decision rights matrix and executive alignment review.

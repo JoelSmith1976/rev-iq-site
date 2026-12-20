@@ -6,7 +6,11 @@
   </url>
   <url>
     <loc>https://rev-iq.ai/resources</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://rev-iq.ai/resources/post-quantum-readiness</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://rev-iq.ai/browse-by-challenge</loc>
@@ -242,7 +246,7 @@
   </url>
   <url>
     <loc>https://rev-iq.ai/skills</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://rev-iq.ai/skills/commercial-engine-scorecard</loc>
@@ -259,6 +263,10 @@
   <url>
     <loc>https://rev-iq.ai/skills/ai-readiness-check</loc>
     <lastmod>2026-10-12</lastmod>
+  </url>
+  <url>
+    <loc>https://rev-iq.ai/skills/pqc-readiness-check</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://rev-iq.ai/skills/positioning-sharpener</loc>
@@ -286,7 +294,7 @@
   </url>
   <url>
     <loc>https://rev-iq.ai/skills/bundles/security-questionnaire-and-trust-kit</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://rev-iq.ai/skills/bundles/sdr-kit</loc>

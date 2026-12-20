@@ -13,6 +13,7 @@ SKIP_DIRS = {".git", "private", "api", "assets", "images", "scripts", "node_modu
 SECTIONS = [
     ("insights/", "Insight"),
     ("articles/", "Resource"),
+    ("resources/", "Resource"),
     ("skills/bundles/", "Skills bundle"),
     ("skills/", "AI Skill"),
     ("tools/", "Tool"),
